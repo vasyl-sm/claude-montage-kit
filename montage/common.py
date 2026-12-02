@@ -33,14 +33,14 @@ def tool(name):
         return local
     found = shutil.which(name)
     if not found:
-        die(f"не знайдено «{name}». Запусти встановлення з теки install/ (див. README).")
+        die(f"не знайдено «{name}». Встанови все за INSTALL.md.")
     return found
 
 
 def model():
     p = os.environ.get("MONTAGE_WHISPER_MODEL") or os.path.join(ROOT, "models", "ggml-large-v3-turbo.bin")
     if not os.path.exists(p):
-        die(f"немає моделі whisper: {p}. Запусти встановлення з теки install/.")
+        die(f"немає моделі whisper: {p}. Встанови все за INSTALL.md.")
     return p
 
 

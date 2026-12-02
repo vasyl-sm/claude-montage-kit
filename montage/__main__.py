@@ -72,7 +72,7 @@ def doctor():
         row("відеокодек", True, common.encoder())
     except SystemExit:
         row("відеокодек", False, "жоден не запрацював")
-    print("Усе готово." if ok else "Є проблеми — запусти встановлення з теки install/ ще раз.")
+    print("Усе готово." if ok else "Є проблеми — повтори встановлення за INSTALL.md.")
     sys.exit(0 if ok else 1)
 
 
