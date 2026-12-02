@@ -1,0 +1,12 @@
+# робочі теки відео, модель і програми не потрапляють у git
+work/
+models/
+bin/
+__pycache__/
+*.pyc
+.DS_Store
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.pcm

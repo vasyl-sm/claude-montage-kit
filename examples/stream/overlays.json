@@ -1,0 +1,23 @@
+{
+ "title":       {"lines": ["ШУКАЛИ ПОЛІЦІЮ", "ЗНАЙШЛИ ЦЕРКВУ"], "sub": "НАЗВА ГРИ · НАЗВА КАНАЛУ"},
+ "lower_third": {"name": "Твій нік", "sub": "VTUBER · TWITCH"},
+ "end_card":    {"line": "ДЯКУЮ, ЩО ДИВИЛИСЬ!", "button": "ПІДПИШИСЬ", "sub": "МОНТАЖ: CLAUDE CODE"},
+ "captions":    {"enabled": true, "max_words": 4, "max_chars": 24},
+ "progress":    true,
+ "chapter_label": "РОЗДІЛ",
+ "badges":      {"chat": "ЧАТ"},
+ "keep_zone":   [0, 540],
+ "events": [
+  {"type": "zoom",    "at": "85:05.0", "hold": 3.6, "scale": 1.45, "focus": [960, 520]},
+  {"type": "sticker", "at": "85:06.2", "text": "ТУМАН 100%", "dur": 2.3, "color": "wht"},
+
+  {"type": "zoom",    "at": "94:06.6", "hold": 2.6, "scale": 1.7, "focus": [250, 770], "snap": true},
+  {"type": "sticker", "at": "94:07.0", "text": "ПОЛІЦЕЙСЬКА ДІЛЬНИЦЯ?!", "dur": 2.4, "color": "blu"},
+  {"type": "shake",   "at": "94:15.2"},
+  {"type": "sticker", "at": "94:19.2", "text": "300 СОТОК!!!", "dur": 1.9, "color": "yel", "rot": 4},
+
+  {"type": "stamp",   "at": "96:10.0", "text": "ЦЕ ЦЕРКВА", "dur": 6},
+  {"type": "sfx",     "at": "95:40.0", "name": "ding", "vol": 0.35},
+  {"type": "shake_on_censor", "from": "109:51", "to": "110:20"}
+ ]
+}
